@@ -10,8 +10,9 @@ This skill targets `udibo/oauth2:0.12.0` on Packagist. Follow the
 OpenSSL, Sodium, Filter and mbstring. For ML-DSA, use PHP 8.4 or later with
 OpenSSL 3.5 or later and a provider that supports the chosen algorithm.
 
-Ask for explicit approval before extending a session’s lifetime or disabling
-issuer, audience, CSRF or callback address checks.
+Never disable issuer, audience, signature, CSRF, state, nonce, PKCE or
+callback address checks to work around an error. Ask for explicit approval
+before extending a session’s lifetime.
 
 Use Text::form() for repeated fields and Secret for credentials.
 
